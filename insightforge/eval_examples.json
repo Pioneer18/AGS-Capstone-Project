@@ -1,0 +1,34 @@
+[
+  {
+    "query": "Which product has the highest total sales and by how much over the second best?",
+    "reference": "Widget A leads total sales. Compare totals from Sales by Product table and quantify gap."
+  },
+  {
+    "query": "Is there a clear sales trend over time? Summarize year-by-year.",
+    "reference": "Use Sales by Year totals and note flat/mild variation; avoid claiming strong growth."
+  },
+  {
+    "query": "Which region is underperforming and what could be done?",
+    "reference": "East has lowest total/avg sales per Sales by Region; propose targeted improvements."
+  },
+  {
+    "query": "Do satisfaction levels align with sales by region?",
+    "reference": "West highest sales but lowest satisfaction; East opposite. Highlight mismatch."
+  },
+  {
+    "query": "Forecast next 30 days of sales.",
+    "reference": "Provide tool-based forecast and state method/assumptions."
+  },
+  {
+    "query": "Is there evidence of gender-based differences in sales?",
+    "reference": "Sales by Gender shows small female edge; call it mild, not dominant."
+  },
+  {
+    "query": "Which product has the lowest satisfaction and how serious is it?",
+    "reference": "Widget B lowest avg satisfaction; quantify difference from top."
+  },
+  {
+    "query": "Give 3 actionable recommendations to improve revenue.",
+    "reference": "Recommendations must tie to product/region winners/laggards and satisfaction patterns."
+  }
+]
